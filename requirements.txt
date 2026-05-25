@@ -1,0 +1,16 @@
+ultralytics
+fastapi
+uvicorn
+opencv-python
+torch
+torchvision
+supervision
+pandas
+matplotlib
+seaborn
+Pillow
+lapx
+tqdm
+yt-dlp
+numpy<2.0
+scipy==1.11.4
